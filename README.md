@@ -1,6 +1,6 @@
 # Agente Blindado — 5 travas contra injeção de prompt
 
-[![Agente Blindado](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/)
+[![Agente Blindado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Claude Code.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/**
 
 🎬 Vídeo: https://www.youtube.com/shorts/CxjmcmF-GWg
 
@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para as travas
 
 ## Licença
 
-MIT. Material educativo do [ARCKHé AI](https://arckhe.club).
+MIT. Material educativo do [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-agente-blindado).
