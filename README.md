@@ -1,6 +1,6 @@
 # Agente Blindado — 5 travas contra injeção de prompt
 
-[![Agente Blindado](guia/assets/banner.jpg)](https://inematds.github.io/agente-blindado/guia/)
+[![Agente Blindado](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Claude Code.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/agente-blindado/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/**
 
 🎬 Vídeo: https://www.youtube.com/shorts/CxjmcmF-GWg
 
@@ -60,7 +60,7 @@ modelos menores ou abertos, e para quando o agente tiver acesso a coisa séria.
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/agente-blindado` | 🧠 você |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/agente-blindado` | 🧠 você |
 | 2 | Escolher o perfil do agente (leitor, escritor, publicador) | ler a tabela da trava 3 | 🧠 você |
 | 3 | Ligar as travas 2, 3 e 4 no projeto | `./instalar.sh <pasta-do-projeto> escritor` (agente sozinho: `--negar`) | ⚙️ script |
 | 4 | Ajustar as regras do dono | editar o topo do `CLAUDE.md` do projeto (o que está entre `< >`) | 🧠 você |
@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para as travas
 
 ## Licença
 
-MIT. Material educativo do [INEMA.CLUB](https://inema.club).
+MIT. Material educativo do [ARCKHé AI](https://arckhe.club).

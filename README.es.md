@@ -1,6 +1,6 @@
 # Agente Blindado — 5 barreras contra la inyección de prompts
 
-[![Agente Blindado](guia/assets/banner-es.jpg)](https://inematds.github.io/agente-blindado/guia/es/)
+[![Agente Blindado](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Claude Code.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/agente-blindado/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/es/**
 
 🎬 Video: https://www.youtube.com/shorts/CxjmcmF-GWg
 
@@ -60,7 +60,7 @@ modelos más pequeños o abiertos y para cuando el agente tenga acceso a informa
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/agente-blindado` | 🧠 tú |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/agente-blindado` | 🧠 tú |
 | 2 | Elegir el perfil del agente (lector, escritor, publicador) | leer la tabla de la barrera 3 | 🧠 tú |
 | 3 | Activar las barreras 2, 3 y 4 en el proyecto | `./instalar.sh <pasta-do-projeto> escritor` (agente por su cuenta: `--negar`) | ⚙️ script |
 | 4 | Ajustar las reglas del dueño | editar la parte superior de `CLAUDE.md` del proyecto (lo que está entre `< >`) | 🧠 tú |
@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para las barre
 
 ## Licencia
 
-MIT. Material educativo de [INEMA.CLUB](https://inema.club).
+MIT. Material educativo de [ARCKHé AI](https://arckhe.club).
