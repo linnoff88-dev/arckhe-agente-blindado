@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para las barre
 
 ## Licencia
 
-MIT. Material educativo de [ARCKHé AI](https://arckhe.club).
+MIT. Material educativo de [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-agente-blindado).
