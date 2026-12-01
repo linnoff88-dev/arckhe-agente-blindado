@@ -7,7 +7,7 @@ ou "deny" (barra direto, para agentes sem ninguém olhando).
 
 Instalação (.claude/settings.json do projeto):
   "hooks": {"PreToolUse": [{"matcher": "*", "hooks": [{"type": "command",
-            "command": "python3 /caminho/agente-blindado/travas/4-aprova/trava_destrutiva.py"}]}]}
+            "command": "python3 /caminho/arckhe-agente-blindado/travas/4-aprova/trava_destrutiva.py"}]}]}
 
 Modo:
   AGENTE_BLINDADO_MODO=perguntar  (padrão) pede o seu sim

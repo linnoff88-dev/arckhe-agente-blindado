@@ -1,6 +1,6 @@
 # CLAUDE.md — agente-blindado
 
-Kit ARCKHé AI: 5 travas contra injeção de prompt + banco de ataques. Repo linnoff88-dev/agente-blindado, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
+Kit ARCKHÉ AI: 5 travas contra injeção de prompt + banco de ataques. Repo linnoff88-dev/agente-blindado, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 Guia em `guia/` (PT) + `guia/en/` + `guia/es/`, GitHub Pages pela raiz. Processo em passos: README §"O processo, do início ao fim".
 
 - Testes sem IA: `python3 -m pytest teste/ -q` (rodar depois de mexer em qualquer trava).

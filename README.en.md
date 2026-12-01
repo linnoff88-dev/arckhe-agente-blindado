@@ -1,6 +1,6 @@
 # Agente Blindado — 5 Locks Against Prompt Injection
 
-[![Agente Blindado](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/en/)
+[![Agente Blindado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Python 3 and, for the Claude Code locks, Claude Code itself.
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-agente-blindado/agente-blindado/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/en/**
 
 🎬 Video: https://www.youtube.com/shorts/CxjmcmF-GWg
 
@@ -57,7 +57,7 @@ attacks, even without locks**: they spotted the hidden instructions and alerted 
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the toolkit | `git clone https://github.com/linnoff88-dev/agente-blindado` | 🧠 you |
+| 1 | Download the toolkit | `git clone https://github.com/linnoff88-dev/arckhe-agente-blindado` | 🧠 you |
 | 2 | Choose the agent profile (reader, writer, publisher) | read the lock 3 table | 🧠 you |
 | 3 | Enable locks 2, 3, and 4 in the project | `./instalar.sh <pasta-do-projeto> escritor` (standalone agent: `--negar`) | ⚙️ script |
 | 4 | Adjust the owner’s rules | edit the top of the project’s `CLAUDE.md` (the part between `< >`) | 🧠 you |
@@ -76,4 +76,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (for locks 3 an
 
 ## License
 
-MIT. Educational material by [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-agente-blindado).
+MIT. Educational material by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/arckhe-agente-blindado).
