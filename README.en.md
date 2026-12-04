@@ -1,6 +1,6 @@
 # Agente Blindado — 5 Locks Against Prompt Injection
 
-[![Agente Blindado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/en/)
+[![Agente Blindado](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,4 +76,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (for locks 3 an
 
 ## License
 
-MIT. Educational material by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/arckhe-agente-blindado).
+MIT. Educational material by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/).

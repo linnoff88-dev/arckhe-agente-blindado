@@ -1,6 +1,6 @@
 # Agente Blindado — 5 barreras contra la inyección de prompts
 
-[![Agente Blindado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/es/)
+[![Agente Blindado](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/)](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para las barre
 
 ## Licencia
 
-MIT. Material educativo de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/arckhe-agente-blindado).
+MIT. Material educativo de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/).
