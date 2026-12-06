@@ -79,4 +79,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (para as travas
 
 ## Licença
 
-MIT. Material educativo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado).
+MIT. Material educativo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-blindado/).
